@@ -20,6 +20,7 @@ Results of this re-implementation differ from those reported in the first submis
 |---|---|
 | `code/` | Training, testing, preprocessing, and evaluation scripts (`code/sunetgan/` is the model code) |
 | `data/split_ids.json` | IDs of the 250 training and 944 test subjects (random split, seed 0, subject-disjoint) |
+| `data/feret_files.csv` | FERET image file used for each subject (file names only, no images) |
 | `logs/` | Per-run `loss_log.csv`, `config.json`, `sessions.log`, `DONE` for the own models; U-GAT-IT and Pix2Pix training logs |
 | `results/` | Evaluation tables (`summary.csv`, `metrics_per_run.csv`, `tables.tex`), model statistics, training-curve figures |
 
@@ -32,8 +33,8 @@ Each folder also has `per_image/<run>.csv` with the per-image metrics (test-subj
 * **Images.** CUFSF sketches are available from the CUHK CUFSF page; the photographs belong to the Color FERET
   database (NIST), which is distributed under a release agreement that does not allow redistribution. Obtain both
   yourself. Processed images, generated photos, and figures that show FERET photos are therefore not published here.
-* **Trained weights.** Generated photos can be reproduced from the weights, so they are withheld unless the FERET
-  release agreement allows publishing them.
+* **Trained weights.** The models were trained on the FERET photographs and are therefore not posted here.
+  They are available from the corresponding author upon request to researchers who have obtained the FERET database.
 * **Official baselines.** Pix2Pix (`pytorch-CycleGAN-and-pix2pix`) and U-GAT-IT (`UGATIT-pytorch`) are run from
   their official repositories. The only change is the replacement of `iterator.next()` with `next(iterator)` in
   `UGATIT.py`; `code/run_seeded.py` fixes the random seeds because the official scripts have no seed option.
