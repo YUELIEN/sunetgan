@@ -9,7 +9,7 @@ This code is a **re-implementation written from the description in the original 
 The original training code, logs, and models could not be recovered, so every model was implemented and re-trained
 from scratch for the revision. The architecture, the ablation variants, the data split, the training settings, and the
 evaluation metrics were defined by the authors before training. The code was written with the assistance of a
-generative AI tool (Claude Sonnet 5.5, Anthropic) and was reviewed, run, and checked by the authors; see the
+generative AI tool (Claude Opus 5.5, Anthropic) and was reviewed, run, and checked by the authors; see the
 AI-use disclosure in the manuscript. Where the original description was not fully specified, the assumptions listed in
 "Implementation assumptions" below were made; they were confirmed with the original author (Ting-Wei Su).
 Results of this re-implementation differ from those reported in the first submission.
