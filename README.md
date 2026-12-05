@@ -3,6 +3,17 @@
 Code and result files for the manuscript *Research on Sketch-to-Real Image Translation Using SUNetGAN*
 (re-implementation prepared for the revision). The repository contains **no images and no trained weights**.
 
+## About this code
+
+This code is a **re-implementation written from the description in the original manuscript** (SUNetGAN by Ting-Wei Su et al.).
+The original training code, logs, and models could not be recovered, so every model was implemented and re-trained
+from scratch for the revision. The architecture, the ablation variants, the data split, the training settings, and the
+evaluation metrics were defined by the authors before training. The code was written with the assistance of a
+generative AI tool (Claude Sonnet 5.5, Anthropic) and was reviewed, run, and checked by the authors; see the
+AI-use disclosure in the manuscript. Where the original description was not fully specified, the assumptions listed in
+"Implementation assumptions" below were made; they were confirmed with the original author (Ting-Wei Su).
+Results of this re-implementation differ from those reported in the first submission.
+
 ## What is included
 
 | Folder | Content |
@@ -68,7 +79,7 @@ U-GAT-IT uses the light version with 50,000 iterations.
 
 ## Implementation assumptions
 
-The following choices were made where the original description was not fully specified:
+The following choices were made where the original description was not fully specified (confirmed with the original author):
 spectral normalization only in the two down-sampling convolutions and the residual blocks of the generator ("full SN");
 SP-SEA block output = input + ResNet path + self-attention path (SAGAN-style attention, gamma initialized to 0);
 batch normalization and Dropout(0.5) in the SUNet-based variants, instance normalization without dropout in the
@@ -93,4 +104,4 @@ See `LICENSE` for the code in this repository. The official Pix2Pix and U-GAT-IT
 
 ## Citation
 
-[to be added after publication]
+If you use this code, please cite the original SUNetGAN manuscript and the revised manuscript [full references to be added after publication].
