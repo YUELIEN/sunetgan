@@ -1,0 +1,16 @@
+# never publish images, weights, or data (FERET release agreement)
+*.png
+!results/figures/*.png
+*.jpg
+*.tif
+*.tiff
+*.bz2
+*.pt
+*.pth
+*.onnx
+runs/
+CUFSF_data/
+private_feret/
+external/
+__pycache__/
+*.bak

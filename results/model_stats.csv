@@ -1,0 +1,10 @@
+model,netG,netD,params_G,params_D,infer_ms,device
+cyclegan,resnet9,basic,11378179,2764737,7.23,NVIDIA RTX 4000 Ada Generation
+netG_A,unet256,basic,54409603,2764737,4.46,NVIDIA RTX 4000 Ada Generation
+netG_B,sunet_plain,basic,5148035,2764737,5.53,NVIDIA RTX 4000 Ada Generation
+netG_C,sunet_sa,basic,7165766,2764737,10.72,NVIDIA RTX 4000 Ada Generation
+netG_D,resnet9_sa,basic,17429068,2764737,22.28,NVIDIA RTX 4000 Ada Generation
+netG_E,sunet_sn_part,basic,7165766,2764737,11.28,NVIDIA RTX 4000 Ada Generation
+netG_F,sunet,basic,7165766,2764737,11.62,NVIDIA RTX 4000 Ada Generation
+netD_A,resnet9,sn,11378179,2764737,6.82,NVIDIA RTX 4000 Ada Generation
+sunetgan,sunet,sn,7165766,2764737,11.62,NVIDIA RTX 4000 Ada Generation

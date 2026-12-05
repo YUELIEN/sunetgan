@@ -1,0 +1,21 @@
+# Training and Pix2Pix baseline (tested with Python 3.10.18)
+torch==2.4.1
+torchvision==0.19.1
+numpy
+Pillow
+matplotlib
+scipy
+pandas
+dominate        # official Pix2Pix
+visdom          # official Pix2Pix
+wandb==0.18.7   # official Pix2Pix (newer versions conflict with protobuf 4.x)
+
+# Evaluation (separate virtual environment)
+scikit-image==0.25.2
+lpips==0.1.4
+piq==0.8.0
+pytorch-fid==0.3.0
+opencv-python
+onnx==1.23.2
+onnxruntime==1.23.2     # CPU build was used; the InsightFace package is optional
+# insightface==0.7.3    # optional; if it is not installed, evaluate.py runs the ArcFace ONNX model directly

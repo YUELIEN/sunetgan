@@ -1,0 +1,1001 @@
+================ Training Loss (Mon Nov 30 17:23:03 2026) ================
+[Rank 0] (epoch: 1, iters: 100, time: 0.051, data: 24.202) , G_GAN: 1.993, G_L1: 44.533, D_real: 0.163, D_fake: 1.443
+
+[Rank 0] (epoch: 1, iters: 200, time: 0.054, data: 0.001) , G_GAN: 0.713, G_L1: 27.235, D_real: 1.091, D_fake: 0.129
+
+[Rank 0] (epoch: 2, iters: 50, time: 0.052, data: 0.001) , G_GAN: 1.816, G_L1: 21.862, D_real: 0.240, D_fake: 0.086
+
+[Rank 0] (epoch: 2, iters: 150, time: 0.107, data: 0.001) , G_GAN: 3.485, G_L1: 42.591, D_real: 0.027, D_fake: 0.066
+
+[Rank 0] (epoch: 2, iters: 250, time: 0.050, data: 0.001) , G_GAN: 3.058, G_L1: 23.597, D_real: 0.241, D_fake: 1.201
+
+[Rank 0] (epoch: 3, iters: 100, time: 0.043, data: 23.627) , G_GAN: 3.695, G_L1: 34.192, D_real: 0.016, D_fake: 0.082
+
+[Rank 0] (epoch: 3, iters: 200, time: 0.044, data: 0.000) , G_GAN: 1.146, G_L1: 40.079, D_real: 0.766, D_fake: 0.097
+
+[Rank 0] (epoch: 4, iters: 50, time: 0.080, data: 0.001) , G_GAN: 2.986, G_L1: 48.237, D_real: 0.048, D_fake: 0.138
+
+[Rank 0] (epoch: 4, iters: 150, time: 0.043, data: 0.000) , G_GAN: 0.763, G_L1: 28.716, D_real: 0.771, D_fake: 0.146
+
+[Rank 0] (epoch: 4, iters: 250, time: 0.044, data: 0.001) , G_GAN: 3.697, G_L1: 59.743, D_real: 0.027, D_fake: 0.105
+
+[Rank 0] (epoch: 5, iters: 100, time: 0.049, data: 23.047) , G_GAN: 3.733, G_L1: 36.465, D_real: 0.199, D_fake: 0.460
+
+[Rank 0] (epoch: 5, iters: 200, time: 1.091, data: 0.001) , G_GAN: 3.250, G_L1: 37.695, D_real: 0.033, D_fake: 0.099
+
+[Rank 0] (epoch: 6, iters: 50, time: 0.043, data: 0.001) , G_GAN: 2.092, G_L1: 23.152, D_real: 0.124, D_fake: 0.472
+
+[Rank 0] (epoch: 6, iters: 150, time: 0.043, data: 0.000) , G_GAN: 2.447, G_L1: 27.362, D_real: 2.779, D_fake: 0.021
+
+[Rank 0] (epoch: 6, iters: 250, time: 0.043, data: 0.001) , G_GAN: 4.127, G_L1: 37.643, D_real: 0.053, D_fake: 0.035
+
+[Rank 0] (epoch: 7, iters: 100, time: 0.288, data: 23.116) , G_GAN: 3.403, G_L1: 46.800, D_real: 0.013, D_fake: 0.072
+
+[Rank 0] (epoch: 7, iters: 200, time: 0.043, data: 0.001) , G_GAN: 0.595, G_L1: 37.197, D_real: 1.987, D_fake: 0.318
+
+[Rank 0] (epoch: 8, iters: 50, time: 0.044, data: 0.001) , G_GAN: 2.903, G_L1: 31.458, D_real: 0.029, D_fake: 0.071
+
+[Rank 0] (epoch: 8, iters: 150, time: 0.043, data: 0.001) , G_GAN: 3.571, G_L1: 56.334, D_real: 0.001, D_fake: 0.069
+
+[Rank 0] (epoch: 8, iters: 250, time: 0.089, data: 0.001) , G_GAN: 3.204, G_L1: 30.448, D_real: 0.025, D_fake: 0.117
+
+[Rank 0] (epoch: 9, iters: 100, time: 0.051, data: 23.031) , G_GAN: 2.477, G_L1: 26.415, D_real: 0.017, D_fake: 0.062
+
+[Rank 0] (epoch: 9, iters: 200, time: 0.045, data: 0.001) , G_GAN: 2.826, G_L1: 34.097, D_real: 0.045, D_fake: 0.141
+
+[Rank 0] (epoch: 10, iters: 50, time: 0.043, data: 0.001) , G_GAN: 3.775, G_L1: 39.337, D_real: 0.030, D_fake: 0.034
+
+[Rank 0] (epoch: 10, iters: 150, time: 0.089, data: 0.000) , G_GAN: 1.154, G_L1: 43.718, D_real: 2.395, D_fake: 2.408
+
+[Rank 0] (epoch: 10, iters: 250, time: 0.045, data: 0.000) , G_GAN: 3.530, G_L1: 26.701, D_real: 0.017, D_fake: 0.054
+
+[Rank 0] (epoch: 11, iters: 100, time: 0.043, data: 23.372) , G_GAN: 3.251, G_L1: 56.737, D_real: 0.003, D_fake: 0.137
+
+[Rank 0] (epoch: 11, iters: 200, time: 0.045, data: 0.001) , G_GAN: 3.446, G_L1: 35.625, D_real: 0.032, D_fake: 0.145
+
+[Rank 0] (epoch: 12, iters: 50, time: 0.089, data: 0.000) , G_GAN: 3.413, G_L1: 39.060, D_real: 0.030, D_fake: 0.052
+
+[Rank 0] (epoch: 12, iters: 150, time: 0.047, data: 0.001) , G_GAN: 2.325, G_L1: 42.306, D_real: 0.237, D_fake: 0.046
+
+[Rank 0] (epoch: 12, iters: 250, time: 0.046, data: 0.001) , G_GAN: 1.319, G_L1: 22.469, D_real: 0.158, D_fake: 1.051
+
+[Rank 0] (epoch: 13, iters: 100, time: 0.046, data: 23.211) , G_GAN: 2.958, G_L1: 46.092, D_real: 0.069, D_fake: 0.060
+
+[Rank 0] (epoch: 13, iters: 200, time: 0.090, data: 0.001) , G_GAN: 0.840, G_L1: 33.369, D_real: 0.514, D_fake: 0.072
+
+[Rank 0] (epoch: 14, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.887, G_L1: 36.454, D_real: 0.001, D_fake: 0.470
+
+[Rank 0] (epoch: 14, iters: 150, time: 0.043, data: 0.000) , G_GAN: 2.530, G_L1: 23.633, D_real: 0.108, D_fake: 0.263
+
+[Rank 0] (epoch: 14, iters: 250, time: 0.051, data: 0.001) , G_GAN: 3.399, G_L1: 33.147, D_real: 0.141, D_fake: 0.033
+
+[Rank 0] (epoch: 15, iters: 100, time: 0.089, data: 23.114) , G_GAN: 1.882, G_L1: 20.128, D_real: 0.827, D_fake: 0.031
+
+[Rank 0] (epoch: 15, iters: 200, time: 0.042, data: 0.001) , G_GAN: 2.498, G_L1: 27.046, D_real: 0.367, D_fake: 0.039
+
+[Rank 0] (epoch: 16, iters: 50, time: 0.050, data: 0.001) , G_GAN: 6.189, G_L1: 43.190, D_real: 0.005, D_fake: 0.004
+
+[Rank 0] (epoch: 16, iters: 150, time: 0.049, data: 0.001) , G_GAN: 3.339, G_L1: 24.480, D_real: 0.359, D_fake: 0.063
+
+[Rank 0] (epoch: 16, iters: 250, time: 0.092, data: 0.000) , G_GAN: 2.612, G_L1: 42.323, D_real: 0.070, D_fake: 1.185
+
+[Rank 0] (epoch: 17, iters: 100, time: 0.043, data: 23.009) , G_GAN: 2.574, G_L1: 36.463, D_real: 0.001, D_fake: 0.079
+
+[Rank 0] (epoch: 17, iters: 200, time: 0.043, data: 0.000) , G_GAN: 4.045, G_L1: 32.769, D_real: 0.007, D_fake: 0.026
+
+[Rank 0] (epoch: 18, iters: 50, time: 0.043, data: 0.001) , G_GAN: 2.980, G_L1: 27.962, D_real: 0.017, D_fake: 0.788
+
+[Rank 0] (epoch: 18, iters: 150, time: 0.092, data: 0.001) , G_GAN: 1.520, G_L1: 21.327, D_real: 0.946, D_fake: 0.206
+
+[Rank 0] (epoch: 18, iters: 250, time: 0.042, data: 0.001) , G_GAN: 3.125, G_L1: 55.198, D_real: 0.001, D_fake: 0.355
+
+[Rank 0] (epoch: 19, iters: 100, time: 0.042, data: 22.934) , G_GAN: 2.992, G_L1: 35.140, D_real: 0.014, D_fake: 0.114
+
+[Rank 0] (epoch: 19, iters: 200, time: 0.051, data: 0.001) , G_GAN: 3.591, G_L1: 30.723, D_real: 0.091, D_fake: 0.040
+
+[Rank 0] (epoch: 20, iters: 50, time: 0.093, data: 0.001) , G_GAN: 2.611, G_L1: 41.719, D_real: 0.001, D_fake: 0.831
+
+[Rank 0] (epoch: 20, iters: 150, time: 0.044, data: 0.000) , G_GAN: 3.539, G_L1: 43.771, D_real: 0.010, D_fake: 0.062
+
+[Rank 0] (epoch: 20, iters: 250, time: 0.043, data: 0.001) , G_GAN: 3.097, G_L1: 48.405, D_real: 0.017, D_fake: 0.116
+
+[Rank 0] (epoch: 21, iters: 100, time: 0.050, data: 23.087) , G_GAN: 2.174, G_L1: 21.998, D_real: 0.729, D_fake: 0.042
+
+[Rank 0] (epoch: 21, iters: 200, time: 0.097, data: 0.000) , G_GAN: 2.732, G_L1: 23.011, D_real: 0.500, D_fake: 0.131
+
+[Rank 0] (epoch: 22, iters: 50, time: 0.043, data: 0.001) , G_GAN: 2.806, G_L1: 44.679, D_real: 0.011, D_fake: 0.091
+
+[Rank 0] (epoch: 22, iters: 150, time: 0.043, data: 0.002) , G_GAN: 2.750, G_L1: 40.346, D_real: 0.338, D_fake: 0.119
+
+[Rank 0] (epoch: 22, iters: 250, time: 0.042, data: 0.001) , G_GAN: 4.441, G_L1: 49.710, D_real: 0.032, D_fake: 0.027
+
+[Rank 0] (epoch: 23, iters: 100, time: 0.098, data: 22.976) , G_GAN: 2.982, G_L1: 38.052, D_real: 0.015, D_fake: 0.046
+
+[Rank 0] (epoch: 23, iters: 200, time: 0.050, data: 0.001) , G_GAN: 3.290, G_L1: 46.892, D_real: 0.126, D_fake: 0.037
+
+[Rank 0] (epoch: 24, iters: 50, time: 0.049, data: 0.001) , G_GAN: 2.579, G_L1: 44.727, D_real: 0.114, D_fake: 1.062
+
+[Rank 0] (epoch: 24, iters: 150, time: 0.050, data: 0.001) , G_GAN: 3.178, G_L1: 31.878, D_real: 0.013, D_fake: 0.147
+
+[Rank 0] (epoch: 24, iters: 250, time: 0.096, data: 0.001) , G_GAN: 2.066, G_L1: 34.683, D_real: 0.033, D_fake: 0.290
+
+[Rank 0] (epoch: 25, iters: 100, time: 0.043, data: 22.992) , G_GAN: 2.212, G_L1: 29.344, D_real: 1.418, D_fake: 0.039
+
+[Rank 0] (epoch: 25, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.316, G_L1: 49.418, D_real: 0.000, D_fake: 2.295
+
+[Rank 0] (epoch: 26, iters: 50, time: 0.044, data: 0.001) , G_GAN: 2.816, G_L1: 38.086, D_real: 0.009, D_fake: 0.417
+
+[Rank 0] (epoch: 26, iters: 150, time: 0.096, data: 0.001) , G_GAN: 3.448, G_L1: 41.454, D_real: 0.118, D_fake: 0.080
+
+[Rank 0] (epoch: 26, iters: 250, time: 0.042, data: 0.001) , G_GAN: 3.966, G_L1: 44.879, D_real: 0.002, D_fake: 0.033
+
+[Rank 0] (epoch: 27, iters: 100, time: 0.046, data: 22.990) , G_GAN: 3.760, G_L1: 28.786, D_real: 0.013, D_fake: 0.040
+
+[Rank 0] (epoch: 27, iters: 200, time: 0.050, data: 0.001) , G_GAN: 0.362, G_L1: 19.431, D_real: 2.781, D_fake: 0.442
+
+[Rank 0] (epoch: 28, iters: 50, time: 0.097, data: 0.001) , G_GAN: 1.877, G_L1: 24.367, D_real: 0.800, D_fake: 0.044
+
+[Rank 0] (epoch: 28, iters: 150, time: 0.044, data: 0.000) , G_GAN: 3.631, G_L1: 26.370, D_real: 0.044, D_fake: 0.057
+
+[Rank 0] (epoch: 28, iters: 250, time: 0.043, data: 0.001) , G_GAN: 3.510, G_L1: 39.912, D_real: 0.000, D_fake: 0.022
+
+[Rank 0] (epoch: 29, iters: 100, time: 0.045, data: 23.018) , G_GAN: 4.977, G_L1: 44.211, D_real: 0.058, D_fake: 0.015
+
+[Rank 0] (epoch: 29, iters: 200, time: 0.096, data: 0.001) , G_GAN: 2.936, G_L1: 26.569, D_real: 3.047, D_fake: 0.012
+
+[Rank 0] (epoch: 30, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.279, G_L1: 45.585, D_real: 0.000, D_fake: 0.752
+
+[Rank 0] (epoch: 30, iters: 150, time: 0.050, data: 0.001) , G_GAN: 3.843, G_L1: 50.928, D_real: 0.002, D_fake: 0.040
+
+[Rank 0] (epoch: 30, iters: 250, time: 0.049, data: 0.001) , G_GAN: 1.309, G_L1: 37.218, D_real: 4.023, D_fake: 0.201
+
+[Rank 0] (epoch: 31, iters: 100, time: 0.100, data: 23.279) , G_GAN: 3.247, G_L1: 29.811, D_real: 0.017, D_fake: 0.055
+
+[Rank 0] (epoch: 31, iters: 200, time: 0.044, data: 0.001) , G_GAN: 4.577, G_L1: 31.156, D_real: 0.013, D_fake: 0.020
+
+[Rank 0] (epoch: 32, iters: 50, time: 0.047, data: 0.001) , G_GAN: 2.418, G_L1: 43.555, D_real: 0.036, D_fake: 0.427
+
+[Rank 0] (epoch: 32, iters: 150, time: 0.050, data: 0.001) , G_GAN: 4.541, G_L1: 36.134, D_real: 0.054, D_fake: 0.019
+
+[Rank 0] (epoch: 32, iters: 250, time: 0.103, data: 0.001) , G_GAN: 1.143, G_L1: 31.288, D_real: 0.452, D_fake: 0.568
+
+[Rank 0] (epoch: 33, iters: 100, time: 0.043, data: 23.188) , G_GAN: 1.140, G_L1: 36.510, D_real: 0.037, D_fake: 0.502
+
+[Rank 0] (epoch: 33, iters: 200, time: 0.043, data: 0.001) , G_GAN: 4.216, G_L1: 38.773, D_real: 0.003, D_fake: 0.021
+
+[Rank 0] (epoch: 34, iters: 50, time: 0.050, data: 0.000) , G_GAN: 2.941, G_L1: 58.245, D_real: 0.001, D_fake: 0.180
+
+[Rank 0] (epoch: 34, iters: 150, time: 0.107, data: 0.000) , G_GAN: 1.982, G_L1: 24.902, D_real: 0.266, D_fake: 0.644
+
+[Rank 0] (epoch: 34, iters: 250, time: 0.047, data: 0.001) , G_GAN: 2.792, G_L1: 32.736, D_real: 0.476, D_fake: 0.066
+
+[Rank 0] (epoch: 35, iters: 100, time: 0.049, data: 23.139) , G_GAN: 0.976, G_L1: 16.592, D_real: 0.121, D_fake: 0.405
+
+[Rank 0] (epoch: 35, iters: 200, time: 0.052, data: 0.000) , G_GAN: 2.758, G_L1: 34.993, D_real: 0.001, D_fake: 0.055
+
+[Rank 0] (epoch: 36, iters: 50, time: 0.100, data: 0.001) , G_GAN: 3.812, G_L1: 42.617, D_real: 0.002, D_fake: 0.543
+
+[Rank 0] (epoch: 36, iters: 150, time: 0.043, data: 0.001) , G_GAN: 0.929, G_L1: 25.798, D_real: 2.151, D_fake: 1.562
+
+[Rank 0] (epoch: 36, iters: 250, time: 0.042, data: 0.001) , G_GAN: 2.522, G_L1: 26.595, D_real: 1.142, D_fake: 0.033
+
+[Rank 0] (epoch: 37, iters: 100, time: 0.044, data: 23.337) , G_GAN: 2.408, G_L1: 19.217, D_real: 0.360, D_fake: 0.060
+
+[Rank 0] (epoch: 37, iters: 200, time: 0.099, data: 0.001) , G_GAN: 2.596, G_L1: 47.934, D_real: 0.000, D_fake: 1.069
+
+[Rank 0] (epoch: 38, iters: 50, time: 0.050, data: 0.001) , G_GAN: 2.504, G_L1: 23.994, D_real: 0.636, D_fake: 0.067
+
+[Rank 0] (epoch: 38, iters: 150, time: 0.050, data: 0.001) , G_GAN: 2.605, G_L1: 23.830, D_real: 1.286, D_fake: 0.034
+
+[Rank 0] (epoch: 38, iters: 250, time: 0.044, data: 0.001) , G_GAN: 4.790, G_L1: 31.366, D_real: 0.000, D_fake: 0.011
+
+[Rank 0] (epoch: 39, iters: 100, time: 0.103, data: 22.974) , G_GAN: 2.627, G_L1: 31.685, D_real: 0.951, D_fake: 0.054
+
+[Rank 0] (epoch: 39, iters: 200, time: 0.042, data: 0.001) , G_GAN: 2.658, G_L1: 34.036, D_real: 0.052, D_fake: 0.115
+
+[Rank 0] (epoch: 40, iters: 50, time: 0.043, data: 0.000) , G_GAN: 2.583, G_L1: 31.549, D_real: 0.182, D_fake: 0.105
+
+[Rank 0] (epoch: 40, iters: 150, time: 0.043, data: 0.001) , G_GAN: 3.705, G_L1: 32.362, D_real: 0.005, D_fake: 0.067
+
+[Rank 0] (epoch: 40, iters: 250, time: 0.100, data: 0.001) , G_GAN: 4.738, G_L1: 30.002, D_real: 0.116, D_fake: 0.008
+
+[Rank 0] (epoch: 41, iters: 100, time: 0.051, data: 23.026) , G_GAN: 2.642, G_L1: 40.114, D_real: 0.277, D_fake: 0.094
+
+[Rank 0] (epoch: 41, iters: 200, time: 0.050, data: 0.001) , G_GAN: 2.515, G_L1: 27.635, D_real: 0.061, D_fake: 0.081
+
+[Rank 0] (epoch: 42, iters: 50, time: 0.043, data: 0.001) , G_GAN: 2.559, G_L1: 31.659, D_real: 0.532, D_fake: 0.064
+
+[Rank 0] (epoch: 42, iters: 150, time: 0.119, data: 0.000) , G_GAN: 3.472, G_L1: 33.507, D_real: 0.023, D_fake: 0.073
+
+[Rank 0] (epoch: 42, iters: 250, time: 0.044, data: 0.000) , G_GAN: 2.348, G_L1: 38.400, D_real: 1.059, D_fake: 0.137
+
+[Rank 0] (epoch: 43, iters: 100, time: 0.049, data: 22.986) , G_GAN: 3.335, G_L1: 31.201, D_real: 0.259, D_fake: 0.328
+
+[Rank 0] (epoch: 43, iters: 200, time: 0.050, data: 0.001) , G_GAN: 2.126, G_L1: 34.910, D_real: 0.273, D_fake: 0.176
+
+[Rank 0] (epoch: 44, iters: 50, time: 0.106, data: 0.001) , G_GAN: 3.537, G_L1: 37.585, D_real: 0.007, D_fake: 0.046
+
+[Rank 0] (epoch: 44, iters: 150, time: 0.044, data: 0.001) , G_GAN: 1.739, G_L1: 16.913, D_real: 0.081, D_fake: 0.423
+
+[Rank 0] (epoch: 44, iters: 250, time: 0.042, data: 0.001) , G_GAN: 3.311, G_L1: 38.196, D_real: 0.868, D_fake: 0.025
+
+[Rank 0] (epoch: 45, iters: 100, time: 0.050, data: 22.986) , G_GAN: 3.424, G_L1: 41.407, D_real: 0.255, D_fake: 0.096
+
+[Rank 0] (epoch: 45, iters: 200, time: 0.107, data: 0.001) , G_GAN: 2.046, G_L1: 28.371, D_real: 0.058, D_fake: 0.283
+
+[Rank 0] (epoch: 46, iters: 50, time: 0.050, data: 0.001) , G_GAN: 3.398, G_L1: 32.802, D_real: 0.002, D_fake: 0.057
+
+[Rank 0] (epoch: 46, iters: 150, time: 0.047, data: 0.002) , G_GAN: 4.054, G_L1: 28.040, D_real: 0.022, D_fake: 0.027
+
+[Rank 0] (epoch: 46, iters: 250, time: 0.047, data: 0.001) , G_GAN: 3.499, G_L1: 33.982, D_real: 0.099, D_fake: 0.043
+
+[Rank 0] (epoch: 47, iters: 100, time: 0.481, data: 23.691) , G_GAN: 2.523, G_L1: 38.272, D_real: 0.329, D_fake: 0.054
+
+[Rank 0] (epoch: 47, iters: 200, time: 0.044, data: 0.001) , G_GAN: 2.061, G_L1: 29.154, D_real: 0.028, D_fake: 0.436
+
+[Rank 0] (epoch: 48, iters: 50, time: 0.052, data: 0.001) , G_GAN: 2.006, G_L1: 21.607, D_real: 3.309, D_fake: 0.093
+
+[Rank 0] (epoch: 48, iters: 150, time: 0.052, data: 0.001) , G_GAN: 1.604, G_L1: 37.050, D_real: 0.001, D_fake: 1.313
+
+[Rank 0] (epoch: 48, iters: 250, time: 0.211, data: 0.000) , G_GAN: 3.998, G_L1: 34.791, D_real: 0.009, D_fake: 0.023
+
+[Rank 0] (epoch: 49, iters: 100, time: 0.043, data: 23.037) , G_GAN: 4.197, G_L1: 32.124, D_real: 1.010, D_fake: 0.022
+
+[Rank 0] (epoch: 49, iters: 200, time: 0.043, data: 0.000) , G_GAN: 2.070, G_L1: 36.544, D_real: 0.001, D_fake: 0.309
+
+[Rank 0] (epoch: 50, iters: 50, time: 0.043, data: 0.000) , G_GAN: 1.776, G_L1: 24.627, D_real: 0.307, D_fake: 0.509
+
+[Rank 0] (epoch: 50, iters: 150, time: 0.108, data: 0.001) , G_GAN: 2.149, G_L1: 26.647, D_real: 0.058, D_fake: 0.440
+
+[Rank 0] (epoch: 50, iters: 250, time: 0.042, data: 0.001) , G_GAN: 1.306, G_L1: 31.507, D_real: 1.488, D_fake: 0.224
+
+[Rank 0] (epoch: 51, iters: 100, time: 0.043, data: 23.197) , G_GAN: 2.877, G_L1: 28.300, D_real: 0.829, D_fake: 0.021
+
+[Rank 0] (epoch: 51, iters: 200, time: 0.044, data: 0.001) , G_GAN: 2.171, G_L1: 31.058, D_real: 0.073, D_fake: 0.277
+
+[Rank 0] (epoch: 52, iters: 50, time: 0.117, data: 0.001) , G_GAN: 1.503, G_L1: 23.400, D_real: 0.553, D_fake: 0.297
+
+[Rank 0] (epoch: 52, iters: 150, time: 0.050, data: 0.000) , G_GAN: 1.335, G_L1: 16.320, D_real: 0.301, D_fake: 0.475
+
+[Rank 0] (epoch: 52, iters: 250, time: 0.051, data: 0.001) , G_GAN: 1.737, G_L1: 32.792, D_real: 0.011, D_fake: 0.712
+
+[Rank 0] (epoch: 53, iters: 100, time: 0.043, data: 23.115) , G_GAN: 2.402, G_L1: 38.030, D_real: 0.078, D_fake: 0.246
+
+[Rank 0] (epoch: 53, iters: 200, time: 0.111, data: 0.001) , G_GAN: 3.572, G_L1: 35.629, D_real: 0.011, D_fake: 0.061
+
+[Rank 0] (epoch: 54, iters: 50, time: 0.049, data: 0.001) , G_GAN: 2.576, G_L1: 32.853, D_real: 0.022, D_fake: 0.135
+
+[Rank 0] (epoch: 54, iters: 150, time: 0.051, data: 0.001) , G_GAN: 2.122, G_L1: 31.268, D_real: 0.496, D_fake: 0.161
+
+[Rank 0] (epoch: 54, iters: 250, time: 0.045, data: 0.001) , G_GAN: 3.194, G_L1: 46.586, D_real: 0.170, D_fake: 0.075
+
+[Rank 0] (epoch: 55, iters: 100, time: 0.111, data: 23.342) , G_GAN: 1.494, G_L1: 61.002, D_real: 0.003, D_fake: 0.567
+
+[Rank 0] (epoch: 55, iters: 200, time: 0.043, data: 0.000) , G_GAN: 2.679, G_L1: 30.237, D_real: 0.003, D_fake: 0.141
+
+[Rank 0] (epoch: 56, iters: 50, time: 0.050, data: 0.001) , G_GAN: 1.181, G_L1: 19.024, D_real: 0.607, D_fake: 1.111
+
+[Rank 0] (epoch: 56, iters: 150, time: 0.051, data: 0.001) , G_GAN: 1.117, G_L1: 20.853, D_real: 1.002, D_fake: 0.188
+
+[Rank 0] (epoch: 56, iters: 250, time: 0.119, data: 0.001) , G_GAN: 1.975, G_L1: 26.579, D_real: 0.039, D_fake: 0.395
+
+[Rank 0] (epoch: 57, iters: 100, time: 0.043, data: 23.107) , G_GAN: 3.151, G_L1: 27.806, D_real: 0.471, D_fake: 0.043
+
+[Rank 0] (epoch: 57, iters: 200, time: 0.043, data: 0.000) , G_GAN: 1.615, G_L1: 39.704, D_real: 0.001, D_fake: 0.690
+
+[Rank 0] (epoch: 58, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.571, G_L1: 18.833, D_real: 0.094, D_fake: 0.784
+
+[Rank 0] (epoch: 58, iters: 150, time: 0.115, data: 0.001) , G_GAN: 0.876, G_L1: 22.522, D_real: 1.021, D_fake: 0.133
+
+[Rank 0] (epoch: 58, iters: 250, time: 0.042, data: 0.001) , G_GAN: 1.512, G_L1: 30.878, D_real: 0.236, D_fake: 0.389
+
+[Rank 0] (epoch: 59, iters: 100, time: 0.050, data: 23.011) , G_GAN: 2.684, G_L1: 44.541, D_real: 0.113, D_fake: 0.218
+
+[Rank 0] (epoch: 59, iters: 200, time: 0.051, data: 0.001) , G_GAN: 2.095, G_L1: 24.897, D_real: 0.195, D_fake: 0.239
+
+[Rank 0] (epoch: 60, iters: 50, time: 0.115, data: 0.001) , G_GAN: 1.134, G_L1: 34.916, D_real: 0.927, D_fake: 0.274
+
+[Rank 0] (epoch: 60, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.128, G_L1: 32.617, D_real: 0.116, D_fake: 0.195
+
+[Rank 0] (epoch: 60, iters: 250, time: 0.042, data: 0.001) , G_GAN: 0.703, G_L1: 21.979, D_real: 1.180, D_fake: 0.342
+
+[Rank 0] (epoch: 61, iters: 100, time: 0.043, data: 23.195) , G_GAN: 2.304, G_L1: 47.791, D_real: 0.230, D_fake: 0.264
+
+[Rank 0] (epoch: 61, iters: 200, time: 0.113, data: 0.001) , G_GAN: 2.182, G_L1: 30.907, D_real: 0.038, D_fake: 0.209
+
+[Rank 0] (epoch: 62, iters: 50, time: 0.043, data: 0.001) , G_GAN: 4.015, G_L1: 50.869, D_real: 0.004, D_fake: 0.030
+
+[Rank 0] (epoch: 62, iters: 150, time: 0.043, data: 0.000) , G_GAN: 2.178, G_L1: 32.092, D_real: 0.117, D_fake: 0.368
+
+[Rank 0] (epoch: 62, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.274, G_L1: 36.672, D_real: 0.010, D_fake: 0.151
+
+[Rank 0] (epoch: 63, iters: 100, time: 0.126, data: 24.257) , G_GAN: 1.335, G_L1: 27.168, D_real: 0.234, D_fake: 0.699
+
+[Rank 0] (epoch: 63, iters: 200, time: 0.046, data: 0.001) , G_GAN: 1.608, G_L1: 28.020, D_real: 0.074, D_fake: 0.338
+
+[Rank 0] (epoch: 64, iters: 50, time: 0.044, data: 0.001) , G_GAN: 1.862, G_L1: 38.960, D_real: 0.002, D_fake: 0.457
+
+[Rank 0] (epoch: 64, iters: 150, time: 0.042, data: 0.001) , G_GAN: 1.900, G_L1: 21.831, D_real: 0.163, D_fake: 0.545
+
+[Rank 0] (epoch: 64, iters: 250, time: 0.122, data: 0.001) , G_GAN: 1.843, G_L1: 28.845, D_real: 1.148, D_fake: 0.054
+
+[Rank 0] (epoch: 65, iters: 100, time: 0.050, data: 23.030) , G_GAN: 0.927, G_L1: 37.863, D_real: 0.400, D_fake: 1.368
+
+[Rank 0] (epoch: 65, iters: 200, time: 0.050, data: 0.000) , G_GAN: 1.863, G_L1: 19.455, D_real: 0.953, D_fake: 0.042
+
+[Rank 0] (epoch: 66, iters: 50, time: 0.042, data: 0.001) , G_GAN: 0.427, G_L1: 19.373, D_real: 1.741, D_fake: 0.412
+
+[Rank 0] (epoch: 66, iters: 150, time: 0.127, data: 0.000) , G_GAN: 1.683, G_L1: 35.813, D_real: 1.392, D_fake: 0.207
+
+[Rank 0] (epoch: 66, iters: 250, time: 0.050, data: 0.001) , G_GAN: 3.190, G_L1: 19.621, D_real: 0.304, D_fake: 0.047
+
+[Rank 0] (epoch: 67, iters: 100, time: 0.047, data: 23.121) , G_GAN: 2.571, G_L1: 34.149, D_real: 0.306, D_fake: 0.098
+
+[Rank 0] (epoch: 67, iters: 200, time: 0.051, data: 0.001) , G_GAN: 4.064, G_L1: 29.699, D_real: 0.200, D_fake: 0.024
+
+[Rank 0] (epoch: 68, iters: 50, time: 0.214, data: 0.001) , G_GAN: 1.746, G_L1: 25.277, D_real: 0.467, D_fake: 0.177
+
+[Rank 0] (epoch: 68, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.464, G_L1: 34.757, D_real: 0.035, D_fake: 0.139
+
+[Rank 0] (epoch: 68, iters: 250, time: 0.042, data: 0.001) , G_GAN: 2.330, G_L1: 25.210, D_real: 0.039, D_fake: 0.181
+
+[Rank 0] (epoch: 69, iters: 100, time: 0.044, data: 23.081) , G_GAN: 1.088, G_L1: 25.889, D_real: 0.036, D_fake: 0.870
+
+[Rank 0] (epoch: 69, iters: 200, time: 0.121, data: 0.001) , G_GAN: 1.021, G_L1: 19.083, D_real: 0.567, D_fake: 0.494
+
+[Rank 0] (epoch: 70, iters: 50, time: 0.053, data: 0.001) , G_GAN: 1.422, G_L1: 26.028, D_real: 0.546, D_fake: 0.405
+
+[Rank 0] (epoch: 70, iters: 150, time: 0.050, data: 0.001) , G_GAN: 1.403, G_L1: 19.323, D_real: 0.534, D_fake: 0.443
+
+[Rank 0] (epoch: 70, iters: 250, time: 0.048, data: 0.001) , G_GAN: 1.418, G_L1: 29.756, D_real: 0.168, D_fake: 0.632
+
+[Rank 0] (epoch: 71, iters: 100, time: 0.123, data: 23.167) , G_GAN: 2.443, G_L1: 29.304, D_real: 0.026, D_fake: 0.454
+
+[Rank 0] (epoch: 71, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.133, G_L1: 26.045, D_real: 0.195, D_fake: 1.647
+
+[Rank 0] (epoch: 72, iters: 50, time: 0.044, data: 0.001) , G_GAN: 1.809, G_L1: 12.991, D_real: 0.123, D_fake: 1.034
+
+[Rank 0] (epoch: 72, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.405, G_L1: 20.119, D_real: 0.523, D_fake: 0.256
+
+[Rank 0] (epoch: 72, iters: 250, time: 0.121, data: 0.000) , G_GAN: 1.996, G_L1: 46.669, D_real: 0.002, D_fake: 0.168
+
+[Rank 0] (epoch: 73, iters: 100, time: 0.044, data: 23.098) , G_GAN: 1.661, G_L1: 31.470, D_real: 0.605, D_fake: 0.250
+
+[Rank 0] (epoch: 73, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.757, G_L1: 40.705, D_real: 0.226, D_fake: 1.598
+
+[Rank 0] (epoch: 74, iters: 50, time: 0.051, data: 0.001) , G_GAN: 1.825, G_L1: 37.602, D_real: 0.008, D_fake: 0.584
+
+[Rank 0] (epoch: 74, iters: 150, time: 0.134, data: 0.001) , G_GAN: 2.609, G_L1: 31.342, D_real: 0.010, D_fake: 0.178
+
+[Rank 0] (epoch: 74, iters: 250, time: 0.050, data: 0.001) , G_GAN: 2.213, G_L1: 47.605, D_real: 0.325, D_fake: 0.097
+
+[Rank 0] (epoch: 75, iters: 100, time: 0.043, data: 23.008) , G_GAN: 0.738, G_L1: 43.837, D_real: 0.000, D_fake: 3.091
+
+[Rank 0] (epoch: 75, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.776, G_L1: 24.387, D_real: 0.132, D_fake: 0.079
+
+[Rank 0] (epoch: 76, iters: 50, time: 0.131, data: 0.001) , G_GAN: 1.701, G_L1: 31.543, D_real: 0.440, D_fake: 0.266
+
+[Rank 0] (epoch: 76, iters: 150, time: 0.043, data: 0.001) , G_GAN: 0.844, G_L1: 17.452, D_real: 1.636, D_fake: 0.296
+
+[Rank 0] (epoch: 76, iters: 250, time: 0.042, data: 0.001) , G_GAN: 2.048, G_L1: 28.610, D_real: 0.033, D_fake: 0.450
+
+[Rank 0] (epoch: 77, iters: 100, time: 0.050, data: 23.147) , G_GAN: 1.956, G_L1: 23.409, D_real: 0.030, D_fake: 0.597
+
+[Rank 0] (epoch: 77, iters: 200, time: 0.149, data: 0.000) , G_GAN: 0.862, G_L1: 21.889, D_real: 0.005, D_fake: 2.375
+
+[Rank 0] (epoch: 78, iters: 50, time: 0.048, data: 0.001) , G_GAN: 1.160, G_L1: 16.403, D_real: 1.417, D_fake: 0.167
+
+[Rank 0] (epoch: 78, iters: 150, time: 0.046, data: 0.001) , G_GAN: 3.239, G_L1: 26.422, D_real: 0.090, D_fake: 0.054
+
+[Rank 0] (epoch: 78, iters: 250, time: 0.046, data: 0.001) , G_GAN: 2.476, G_L1: 29.638, D_real: 0.109, D_fake: 0.146
+
+[Rank 0] (epoch: 79, iters: 100, time: 0.129, data: 22.926) , G_GAN: 1.434, G_L1: 19.741, D_real: 1.164, D_fake: 0.113
+
+[Rank 0] (epoch: 79, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.811, G_L1: 27.955, D_real: 0.955, D_fake: 0.162
+
+[Rank 0] (epoch: 80, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.725, G_L1: 41.899, D_real: 0.002, D_fake: 0.803
+
+[Rank 0] (epoch: 80, iters: 150, time: 0.045, data: 0.000) , G_GAN: 1.168, G_L1: 16.363, D_real: 2.046, D_fake: 0.150
+
+[Rank 0] (epoch: 80, iters: 250, time: 0.126, data: 0.001) , G_GAN: 2.356, G_L1: 18.324, D_real: 0.793, D_fake: 0.057
+
+[Rank 0] (epoch: 81, iters: 100, time: 0.051, data: 23.088) , G_GAN: 2.491, G_L1: 44.852, D_real: 0.257, D_fake: 0.088
+
+[Rank 0] (epoch: 81, iters: 200, time: 0.051, data: 0.001) , G_GAN: 1.025, G_L1: 17.983, D_real: 0.693, D_fake: 0.272
+
+[Rank 0] (epoch: 82, iters: 50, time: 0.042, data: 0.001) , G_GAN: 1.820, G_L1: 26.709, D_real: 0.016, D_fake: 0.490
+
+[Rank 0] (epoch: 82, iters: 150, time: 0.232, data: 0.001) , G_GAN: 2.961, G_L1: 29.471, D_real: 0.593, D_fake: 0.033
+
+[Rank 0] (epoch: 82, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.132, G_L1: 19.625, D_real: 0.067, D_fake: 0.647
+
+[Rank 0] (epoch: 83, iters: 100, time: 0.043, data: 22.940) , G_GAN: 1.439, G_L1: 20.245, D_real: 1.587, D_fake: 0.104
+
+[Rank 0] (epoch: 83, iters: 200, time: 0.043, data: 0.001) , G_GAN: 4.500, G_L1: 43.467, D_real: 0.032, D_fake: 0.022
+
+[Rank 0] (epoch: 84, iters: 50, time: 0.126, data: 0.000) , G_GAN: 1.108, G_L1: 28.369, D_real: 0.003, D_fake: 2.915
+
+[Rank 0] (epoch: 84, iters: 150, time: 0.044, data: 0.001) , G_GAN: 1.900, G_L1: 21.365, D_real: 1.257, D_fake: 0.066
+
+[Rank 0] (epoch: 84, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.170, G_L1: 49.800, D_real: 0.534, D_fake: 0.122
+
+[Rank 0] (epoch: 85, iters: 100, time: 0.051, data: 23.058) , G_GAN: 0.819, G_L1: 29.884, D_real: 1.070, D_fake: 0.660
+
+[Rank 0] (epoch: 85, iters: 200, time: 0.135, data: 0.000) , G_GAN: 1.628, G_L1: 29.684, D_real: 0.010, D_fake: 1.562
+
+[Rank 0] (epoch: 86, iters: 50, time: 0.043, data: 0.000) , G_GAN: 1.231, G_L1: 30.094, D_real: 1.020, D_fake: 0.219
+
+[Rank 0] (epoch: 86, iters: 150, time: 0.046, data: 0.001) , G_GAN: 2.077, G_L1: 43.619, D_real: 0.001, D_fake: 0.343
+
+[Rank 0] (epoch: 86, iters: 250, time: 0.054, data: 0.000) , G_GAN: 1.196, G_L1: 18.579, D_real: 0.943, D_fake: 0.182
+
+[Rank 0] (epoch: 87, iters: 100, time: 0.131, data: 23.091) , G_GAN: 3.504, G_L1: 24.516, D_real: 0.326, D_fake: 0.032
+
+[Rank 0] (epoch: 87, iters: 200, time: 0.044, data: 0.001) , G_GAN: 1.555, G_L1: 35.127, D_real: 0.000, D_fake: 0.794
+
+[Rank 0] (epoch: 88, iters: 50, time: 0.047, data: 0.001) , G_GAN: 2.009, G_L1: 42.618, D_real: 0.000, D_fake: 1.348
+
+[Rank 0] (epoch: 88, iters: 150, time: 0.046, data: 0.001) , G_GAN: 2.904, G_L1: 39.975, D_real: 0.005, D_fake: 0.168
+
+[Rank 0] (epoch: 88, iters: 250, time: 0.138, data: 0.001) , G_GAN: 2.530, G_L1: 18.963, D_real: 0.449, D_fake: 0.053
+
+[Rank 0] (epoch: 89, iters: 100, time: 0.048, data: 23.123) , G_GAN: 2.527, G_L1: 27.412, D_real: 0.013, D_fake: 0.136
+
+[Rank 0] (epoch: 89, iters: 200, time: 0.045, data: 0.000) , G_GAN: 1.613, G_L1: 25.036, D_real: 0.001, D_fake: 1.394
+
+[Rank 0] (epoch: 90, iters: 50, time: 0.046, data: 0.000) , G_GAN: 2.044, G_L1: 26.803, D_real: 0.476, D_fake: 0.351
+
+[Rank 0] (epoch: 90, iters: 150, time: 0.155, data: 0.001) , G_GAN: 2.340, G_L1: 21.722, D_real: 0.078, D_fake: 0.261
+
+[Rank 0] (epoch: 90, iters: 250, time: 0.047, data: 0.001) , G_GAN: 2.522, G_L1: 37.678, D_real: 0.023, D_fake: 0.228
+
+[Rank 0] (epoch: 91, iters: 100, time: 0.044, data: 23.257) , G_GAN: 2.583, G_L1: 32.202, D_real: 1.311, D_fake: 0.057
+
+[Rank 0] (epoch: 91, iters: 200, time: 0.042, data: 0.000) , G_GAN: 1.320, G_L1: 28.379, D_real: 0.065, D_fake: 0.469
+
+[Rank 0] (epoch: 92, iters: 50, time: 0.140, data: 0.000) , G_GAN: 0.866, G_L1: 11.825, D_real: 1.131, D_fake: 0.205
+
+[Rank 0] (epoch: 92, iters: 150, time: 0.049, data: 0.001) , G_GAN: 1.940, G_L1: 22.433, D_real: 0.538, D_fake: 0.103
+
+[Rank 0] (epoch: 92, iters: 250, time: 0.046, data: 0.000) , G_GAN: 1.861, G_L1: 21.856, D_real: 0.660, D_fake: 0.145
+
+[Rank 0] (epoch: 93, iters: 100, time: 0.043, data: 23.000) , G_GAN: 1.652, G_L1: 12.889, D_real: 0.206, D_fake: 0.695
+
+[Rank 0] (epoch: 93, iters: 200, time: 0.135, data: 0.001) , G_GAN: 2.489, G_L1: 25.343, D_real: 0.044, D_fake: 0.170
+
+[Rank 0] (epoch: 94, iters: 50, time: 0.044, data: 0.000) , G_GAN: 1.047, G_L1: 14.844, D_real: 2.101, D_fake: 0.251
+
+[Rank 0] (epoch: 94, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.031, G_L1: 20.595, D_real: 0.575, D_fake: 0.109
+
+[Rank 0] (epoch: 94, iters: 250, time: 0.043, data: 0.001) , G_GAN: 0.760, G_L1: 21.391, D_real: 3.038, D_fake: 0.516
+
+[Rank 0] (epoch: 95, iters: 100, time: 0.137, data: 23.102) , G_GAN: 2.145, G_L1: 17.972, D_real: 0.389, D_fake: 0.129
+
+[Rank 0] (epoch: 95, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.349, G_L1: 29.089, D_real: 0.195, D_fake: 0.219
+
+[Rank 0] (epoch: 96, iters: 50, time: 0.045, data: 0.001) , G_GAN: 2.704, G_L1: 26.261, D_real: 0.007, D_fake: 0.191
+
+[Rank 0] (epoch: 96, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.500, G_L1: 27.261, D_real: 0.024, D_fake: 0.562
+
+[Rank 0] (epoch: 96, iters: 250, time: 0.136, data: 0.001) , G_GAN: 1.338, G_L1: 28.297, D_real: 0.046, D_fake: 1.685
+
+[Rank 0] (epoch: 97, iters: 100, time: 0.046, data: 23.469) , G_GAN: 2.098, G_L1: 9.891, D_real: 0.075, D_fake: 1.193
+
+[Rank 0] (epoch: 97, iters: 200, time: 0.049, data: 0.001) , G_GAN: 0.491, G_L1: 14.215, D_real: 1.235, D_fake: 0.081
+
+[Rank 0] (epoch: 98, iters: 50, time: 0.043, data: 0.001) , G_GAN: 2.089, G_L1: 26.078, D_real: 0.011, D_fake: 0.275
+
+[Rank 0] (epoch: 98, iters: 150, time: 0.134, data: 0.001) , G_GAN: 1.904, G_L1: 26.666, D_real: 0.011, D_fake: 0.618
+
+[Rank 0] (epoch: 98, iters: 250, time: 0.044, data: 0.001) , G_GAN: 2.935, G_L1: 21.788, D_real: 0.824, D_fake: 0.037
+
+[Rank 0] (epoch: 99, iters: 100, time: 0.049, data: 22.982) , G_GAN: 0.998, G_L1: 14.994, D_real: 0.861, D_fake: 0.704
+
+[Rank 0] (epoch: 99, iters: 200, time: 0.050, data: 0.001) , G_GAN: 2.170, G_L1: 25.782, D_real: 0.017, D_fake: 0.263
+
+[Rank 0] (epoch: 100, iters: 50, time: 0.142, data: 0.001) , G_GAN: 1.857, G_L1: 29.307, D_real: 0.012, D_fake: 1.804
+
+[Rank 0] (epoch: 100, iters: 150, time: 0.051, data: 0.001) , G_GAN: 1.656, G_L1: 18.780, D_real: 0.657, D_fake: 0.240
+
+[Rank 0] (epoch: 100, iters: 250, time: 0.050, data: 0.001) , G_GAN: 1.157, G_L1: 20.667, D_real: 0.241, D_fake: 0.788
+
+[Rank 0] (epoch: 101, iters: 100, time: 0.044, data: 23.108) , G_GAN: 1.713, G_L1: 23.632, D_real: 0.055, D_fake: 0.803
+
+[Rank 0] (epoch: 101, iters: 200, time: 0.141, data: 0.000) , G_GAN: 2.771, G_L1: 32.128, D_real: 0.292, D_fake: 0.123
+
+[Rank 0] (epoch: 102, iters: 50, time: 0.044, data: 0.001) , G_GAN: 1.989, G_L1: 24.979, D_real: 0.347, D_fake: 0.313
+
+[Rank 0] (epoch: 102, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.118, G_L1: 25.956, D_real: 0.220, D_fake: 0.859
+
+[Rank 0] (epoch: 102, iters: 250, time: 0.042, data: 0.001) , G_GAN: 1.926, G_L1: 27.539, D_real: 0.037, D_fake: 0.627
+
+[Rank 0] (epoch: 103, iters: 100, time: 0.147, data: 23.024) , G_GAN: 3.119, G_L1: 33.279, D_real: 0.146, D_fake: 0.093
+
+[Rank 0] (epoch: 103, iters: 200, time: 0.051, data: 0.001) , G_GAN: 2.500, G_L1: 26.049, D_real: 0.021, D_fake: 0.138
+
+[Rank 0] (epoch: 104, iters: 50, time: 0.042, data: 0.001) , G_GAN: 1.052, G_L1: 16.793, D_real: 1.420, D_fake: 0.159
+
+[Rank 0] (epoch: 104, iters: 150, time: 0.042, data: 0.000) , G_GAN: 2.923, G_L1: 38.108, D_real: 0.044, D_fake: 0.154
+
+[Rank 0] (epoch: 104, iters: 250, time: 0.241, data: 0.000) , G_GAN: 1.646, G_L1: 26.936, D_real: 0.050, D_fake: 1.798
+
+[Rank 0] (epoch: 105, iters: 100, time: 0.044, data: 23.040) , G_GAN: 1.024, G_L1: 24.006, D_real: 1.214, D_fake: 0.195
+
+[Rank 0] (epoch: 105, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.296, G_L1: 29.068, D_real: 0.173, D_fake: 0.168
+
+[Rank 0] (epoch: 106, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.702, G_L1: 32.180, D_real: 0.005, D_fake: 0.541
+
+[Rank 0] (epoch: 106, iters: 150, time: 0.151, data: 0.001) , G_GAN: 1.053, G_L1: 21.766, D_real: 0.020, D_fake: 1.972
+
+[Rank 0] (epoch: 106, iters: 250, time: 0.054, data: 0.001) , G_GAN: 2.035, G_L1: 21.612, D_real: 0.028, D_fake: 0.616
+
+[Rank 0] (epoch: 107, iters: 100, time: 0.042, data: 23.092) , G_GAN: 2.842, G_L1: 27.336, D_real: 0.394, D_fake: 0.045
+
+[Rank 0] (epoch: 107, iters: 200, time: 0.042, data: 0.001) , G_GAN: 1.224, G_L1: 19.823, D_real: 0.253, D_fake: 0.438
+
+[Rank 0] (epoch: 108, iters: 50, time: 0.150, data: 0.001) , G_GAN: 1.964, G_L1: 19.496, D_real: 0.402, D_fake: 0.205
+
+[Rank 0] (epoch: 108, iters: 150, time: 0.051, data: 0.001) , G_GAN: 1.791, G_L1: 20.496, D_real: 0.086, D_fake: 0.604
+
+[Rank 0] (epoch: 108, iters: 250, time: 0.047, data: 0.000) , G_GAN: 1.887, G_L1: 19.340, D_real: 0.600, D_fake: 0.215
+
+[Rank 0] (epoch: 109, iters: 100, time: 0.046, data: 23.150) , G_GAN: 2.259, G_L1: 26.269, D_real: 0.002, D_fake: 0.346
+
+[Rank 0] (epoch: 109, iters: 200, time: 0.149, data: 0.001) , G_GAN: 1.032, G_L1: 20.882, D_real: 0.009, D_fake: 1.567
+
+[Rank 0] (epoch: 110, iters: 50, time: 0.050, data: 0.001) , G_GAN: 1.210, G_L1: 12.890, D_real: 0.188, D_fake: 0.876
+
+[Rank 0] (epoch: 110, iters: 150, time: 0.050, data: 0.001) , G_GAN: 2.334, G_L1: 31.606, D_real: 0.378, D_fake: 0.150
+
+[Rank 0] (epoch: 110, iters: 250, time: 0.049, data: 0.000) , G_GAN: 1.510, G_L1: 29.031, D_real: 2.370, D_fake: 0.070
+
+[Rank 0] (epoch: 111, iters: 100, time: 0.154, data: 23.133) , G_GAN: 2.585, G_L1: 18.087, D_real: 0.102, D_fake: 0.193
+
+[Rank 0] (epoch: 111, iters: 200, time: 0.053, data: 0.001) , G_GAN: 2.026, G_L1: 18.802, D_real: 0.208, D_fake: 0.452
+
+[Rank 0] (epoch: 112, iters: 50, time: 0.044, data: 0.001) , G_GAN: 2.641, G_L1: 27.348, D_real: 0.220, D_fake: 0.140
+
+[Rank 0] (epoch: 112, iters: 150, time: 0.042, data: 0.002) , G_GAN: 1.875, G_L1: 25.495, D_real: 0.254, D_fake: 0.352
+
+[Rank 0] (epoch: 112, iters: 250, time: 0.148, data: 0.000) , G_GAN: 0.950, G_L1: 12.796, D_real: 1.025, D_fake: 0.507
+
+[Rank 0] (epoch: 113, iters: 100, time: 0.044, data: 23.096) , G_GAN: 2.558, G_L1: 35.538, D_real: 0.062, D_fake: 0.197
+
+[Rank 0] (epoch: 113, iters: 200, time: 0.044, data: 0.001) , G_GAN: 2.926, G_L1: 14.771, D_real: 0.105, D_fake: 0.201
+
+[Rank 0] (epoch: 114, iters: 50, time: 0.049, data: 0.001) , G_GAN: 1.461, G_L1: 12.704, D_real: 1.103, D_fake: 0.062
+
+[Rank 0] (epoch: 114, iters: 150, time: 0.172, data: 0.000) , G_GAN: 2.169, G_L1: 17.076, D_real: 0.809, D_fake: 0.066
+
+[Rank 0] (epoch: 114, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.087, G_L1: 16.496, D_real: 0.697, D_fake: 0.106
+
+[Rank 0] (epoch: 115, iters: 100, time: 0.042, data: 22.934) , G_GAN: 2.907, G_L1: 22.747, D_real: 0.081, D_fake: 0.091
+
+[Rank 0] (epoch: 115, iters: 200, time: 0.043, data: 0.000) , G_GAN: 1.490, G_L1: 27.393, D_real: 0.511, D_fake: 0.515
+
+[Rank 0] (epoch: 116, iters: 50, time: 0.254, data: 0.000) , G_GAN: 4.038, G_L1: 35.971, D_real: 0.214, D_fake: 0.032
+
+[Rank 0] (epoch: 116, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.429, G_L1: 30.944, D_real: 0.140, D_fake: 0.134
+
+[Rank 0] (epoch: 116, iters: 250, time: 0.044, data: 0.001) , G_GAN: 1.047, G_L1: 30.031, D_real: 0.433, D_fake: 0.513
+
+[Rank 0] (epoch: 117, iters: 100, time: 0.052, data: 23.187) , G_GAN: 1.658, G_L1: 19.390, D_real: 0.749, D_fake: 0.121
+
+[Rank 0] (epoch: 117, iters: 200, time: 0.157, data: 0.001) , G_GAN: 1.585, G_L1: 27.907, D_real: 0.200, D_fake: 0.588
+
+[Rank 0] (epoch: 118, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.662, G_L1: 22.849, D_real: 0.052, D_fake: 0.408
+
+[Rank 0] (epoch: 118, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.066, G_L1: 28.550, D_real: 0.096, D_fake: 0.178
+
+[Rank 0] (epoch: 118, iters: 250, time: 0.042, data: 0.000) , G_GAN: 1.112, G_L1: 12.789, D_real: 2.308, D_fake: 0.047
+
+[Rank 0] (epoch: 119, iters: 100, time: 0.161, data: 22.992) , G_GAN: 1.910, G_L1: 17.872, D_real: 3.572, D_fake: 0.047
+
+[Rank 0] (epoch: 119, iters: 200, time: 0.050, data: 0.001) , G_GAN: 1.142, G_L1: 12.830, D_real: 1.032, D_fake: 0.202
+
+[Rank 0] (epoch: 120, iters: 50, time: 0.045, data: 0.001) , G_GAN: 1.656, G_L1: 27.295, D_real: 0.090, D_fake: 0.376
+
+[Rank 0] (epoch: 120, iters: 150, time: 0.044, data: 0.001) , G_GAN: 1.924, G_L1: 22.837, D_real: 0.097, D_fake: 0.293
+
+[Rank 0] (epoch: 120, iters: 250, time: 0.155, data: 0.001) , G_GAN: 1.885, G_L1: 21.318, D_real: 0.211, D_fake: 0.492
+
+[Rank 0] (epoch: 121, iters: 100, time: 0.048, data: 23.201) , G_GAN: 2.147, G_L1: 24.234, D_real: 0.013, D_fake: 0.735
+
+[Rank 0] (epoch: 121, iters: 200, time: 0.049, data: 0.001) , G_GAN: 2.056, G_L1: 32.295, D_real: 0.416, D_fake: 0.156
+
+[Rank 0] (epoch: 122, iters: 50, time: 0.051, data: 0.001) , G_GAN: 2.462, G_L1: 21.788, D_real: 0.492, D_fake: 0.077
+
+[Rank 0] (epoch: 122, iters: 150, time: 1.348, data: 0.000) , G_GAN: 1.414, G_L1: 17.219, D_real: 0.075, D_fake: 0.624
+
+[Rank 0] (epoch: 122, iters: 250, time: 0.046, data: 0.001) , G_GAN: 2.089, G_L1: 25.915, D_real: 0.149, D_fake: 0.235
+
+[Rank 0] (epoch: 123, iters: 100, time: 0.043, data: 23.062) , G_GAN: 2.496, G_L1: 32.143, D_real: 0.055, D_fake: 0.183
+
+[Rank 0] (epoch: 123, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.451, G_L1: 15.624, D_real: 0.276, D_fake: 0.302
+
+[Rank 0] (epoch: 124, iters: 50, time: 0.245, data: 0.000) , G_GAN: 2.846, G_L1: 42.928, D_real: 0.144, D_fake: 0.074
+
+[Rank 0] (epoch: 124, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.498, G_L1: 15.871, D_real: 0.963, D_fake: 0.153
+
+[Rank 0] (epoch: 124, iters: 250, time: 0.050, data: 0.001) , G_GAN: 2.129, G_L1: 24.824, D_real: 0.326, D_fake: 0.184
+
+[Rank 0] (epoch: 125, iters: 100, time: 0.043, data: 23.004) , G_GAN: 2.064, G_L1: 19.026, D_real: 0.035, D_fake: 0.509
+
+[Rank 0] (epoch: 125, iters: 200, time: 0.154, data: 0.001) , G_GAN: 1.734, G_L1: 22.974, D_real: 0.047, D_fake: 0.291
+
+[Rank 0] (epoch: 126, iters: 50, time: 0.043, data: 0.001) , G_GAN: 2.059, G_L1: 42.254, D_real: 0.030, D_fake: 0.782
+
+[Rank 0] (epoch: 126, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.597, G_L1: 19.780, D_real: 0.320, D_fake: 0.210
+
+[Rank 0] (epoch: 126, iters: 250, time: 0.043, data: 0.001) , G_GAN: 1.779, G_L1: 26.397, D_real: 0.312, D_fake: 0.456
+
+[Rank 0] (epoch: 127, iters: 100, time: 0.149, data: 23.153) , G_GAN: 1.925, G_L1: 25.666, D_real: 0.006, D_fake: 0.342
+
+[Rank 0] (epoch: 127, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.004, G_L1: 14.468, D_real: 0.457, D_fake: 0.738
+
+[Rank 0] (epoch: 128, iters: 50, time: 0.051, data: 0.001) , G_GAN: 1.565, G_L1: 13.467, D_real: 0.306, D_fake: 0.313
+
+[Rank 0] (epoch: 128, iters: 150, time: 0.050, data: 0.001) , G_GAN: 1.704, G_L1: 15.218, D_real: 0.915, D_fake: 0.298
+
+[Rank 0] (epoch: 128, iters: 250, time: 0.164, data: 0.000) , G_GAN: 2.508, G_L1: 18.986, D_real: 0.060, D_fake: 0.148
+
+[Rank 0] (epoch: 129, iters: 100, time: 0.043, data: 23.053) , G_GAN: 1.299, G_L1: 16.035, D_real: 0.094, D_fake: 0.848
+
+[Rank 0] (epoch: 129, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.706, G_L1: 17.896, D_real: 0.181, D_fake: 1.297
+
+[Rank 0] (epoch: 130, iters: 50, time: 0.050, data: 0.001) , G_GAN: 1.327, G_L1: 27.042, D_real: 0.378, D_fake: 0.538
+
+[Rank 0] (epoch: 130, iters: 150, time: 0.164, data: 0.001) , G_GAN: 1.351, G_L1: 17.400, D_real: 0.045, D_fake: 1.261
+
+[Rank 0] (epoch: 130, iters: 250, time: 0.050, data: 0.001) , G_GAN: 4.087, G_L1: 25.748, D_real: 0.102, D_fake: 0.048
+
+[Rank 0] (epoch: 131, iters: 100, time: 0.044, data: 23.227) , G_GAN: 1.917, G_L1: 20.071, D_real: 0.050, D_fake: 0.726
+
+[Rank 0] (epoch: 131, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.560, G_L1: 15.360, D_real: 1.357, D_fake: 0.035
+
+[Rank 0] (epoch: 132, iters: 50, time: 0.173, data: 0.000) , G_GAN: 1.359, G_L1: 20.130, D_real: 0.597, D_fake: 0.188
+
+[Rank 0] (epoch: 132, iters: 150, time: 0.048, data: 0.001) , G_GAN: 1.928, G_L1: 27.121, D_real: 0.011, D_fake: 0.406
+
+[Rank 0] (epoch: 132, iters: 250, time: 0.054, data: 0.000) , G_GAN: 1.239, G_L1: 9.718, D_real: 1.083, D_fake: 0.142
+
+[Rank 0] (epoch: 133, iters: 100, time: 0.046, data: 23.056) , G_GAN: 1.685, G_L1: 44.615, D_real: 0.004, D_fake: 0.470
+
+[Rank 0] (epoch: 133, iters: 200, time: 0.262, data: 0.002) , G_GAN: 2.146, G_L1: 22.873, D_real: 0.688, D_fake: 0.186
+
+[Rank 0] (epoch: 134, iters: 50, time: 0.045, data: 0.001) , G_GAN: 1.998, G_L1: 25.532, D_real: 0.032, D_fake: 0.477
+
+[Rank 0] (epoch: 134, iters: 150, time: 0.043, data: 0.002) , G_GAN: 2.269, G_L1: 30.749, D_real: 0.422, D_fake: 0.167
+
+[Rank 0] (epoch: 134, iters: 250, time: 0.045, data: 0.001) , G_GAN: 1.519, G_L1: 26.364, D_real: 0.866, D_fake: 0.126
+
+[Rank 0] (epoch: 135, iters: 100, time: 0.360, data: 23.082) , G_GAN: 2.681, G_L1: 17.370, D_real: 0.091, D_fake: 0.162
+
+[Rank 0] (epoch: 135, iters: 200, time: 0.046, data: 0.001) , G_GAN: 1.793, G_L1: 15.776, D_real: 0.262, D_fake: 0.249
+
+[Rank 0] (epoch: 136, iters: 50, time: 0.043, data: 0.000) , G_GAN: 1.582, G_L1: 23.086, D_real: 0.006, D_fake: 0.738
+
+[Rank 0] (epoch: 136, iters: 150, time: 0.043, data: 0.001) , G_GAN: 3.205, G_L1: 24.966, D_real: 0.099, D_fake: 0.068
+
+[Rank 0] (epoch: 136, iters: 250, time: 0.170, data: 0.001) , G_GAN: 2.044, G_L1: 18.347, D_real: 0.339, D_fake: 0.219
+
+[Rank 0] (epoch: 137, iters: 100, time: 0.043, data: 22.982) , G_GAN: 2.335, G_L1: 29.901, D_real: 0.004, D_fake: 0.196
+
+[Rank 0] (epoch: 137, iters: 200, time: 0.042, data: 0.001) , G_GAN: 1.807, G_L1: 26.101, D_real: 0.720, D_fake: 0.156
+
+[Rank 0] (epoch: 138, iters: 50, time: 0.042, data: 0.001) , G_GAN: 0.786, G_L1: 11.884, D_real: 0.992, D_fake: 0.251
+
+[Rank 0] (epoch: 138, iters: 150, time: 0.163, data: 0.001) , G_GAN: 2.184, G_L1: 15.991, D_real: 0.645, D_fake: 0.090
+
+[Rank 0] (epoch: 138, iters: 250, time: 0.044, data: 0.001) , G_GAN: 2.029, G_L1: 20.628, D_real: 0.030, D_fake: 0.445
+
+[Rank 0] (epoch: 139, iters: 100, time: 0.051, data: 23.024) , G_GAN: 1.868, G_L1: 19.946, D_real: 0.070, D_fake: 0.360
+
+[Rank 0] (epoch: 139, iters: 200, time: 0.050, data: 0.001) , G_GAN: 1.321, G_L1: 16.397, D_real: 0.215, D_fake: 0.861
+
+[Rank 0] (epoch: 140, iters: 50, time: 0.162, data: 0.001) , G_GAN: 4.256, G_L1: 28.554, D_real: 0.062, D_fake: 0.021
+
+[Rank 0] (epoch: 140, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.035, G_L1: 18.855, D_real: 0.291, D_fake: 0.635
+
+[Rank 0] (epoch: 140, iters: 250, time: 0.047, data: 0.001) , G_GAN: 1.504, G_L1: 21.175, D_real: 0.212, D_fake: 0.788
+
+[Rank 0] (epoch: 141, iters: 100, time: 0.046, data: 23.177) , G_GAN: 1.742, G_L1: 20.763, D_real: 0.012, D_fake: 0.857
+
+[Rank 0] (epoch: 141, iters: 200, time: 0.270, data: 0.001) , G_GAN: 1.339, G_L1: 18.987, D_real: 0.058, D_fake: 1.183
+
+[Rank 0] (epoch: 142, iters: 50, time: 0.043, data: 0.001) , G_GAN: 2.103, G_L1: 29.252, D_real: 0.154, D_fake: 0.299
+
+[Rank 0] (epoch: 142, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.902, G_L1: 24.155, D_real: 0.017, D_fake: 0.104
+
+[Rank 0] (epoch: 142, iters: 250, time: 0.043, data: 0.001) , G_GAN: 1.430, G_L1: 19.494, D_real: 0.140, D_fake: 0.716
+
+[Rank 0] (epoch: 143, iters: 100, time: 0.171, data: 23.274) , G_GAN: 2.031, G_L1: 17.169, D_real: 0.092, D_fake: 0.471
+
+[Rank 0] (epoch: 143, iters: 200, time: 0.047, data: 0.001) , G_GAN: 2.087, G_L1: 23.613, D_real: 0.764, D_fake: 0.121
+
+[Rank 0] (epoch: 144, iters: 50, time: 0.050, data: 0.001) , G_GAN: 1.184, G_L1: 23.685, D_real: 0.950, D_fake: 0.720
+
+[Rank 0] (epoch: 144, iters: 150, time: 0.044, data: 0.001) , G_GAN: 1.777, G_L1: 29.164, D_real: 0.233, D_fake: 0.366
+
+[Rank 0] (epoch: 144, iters: 250, time: 0.166, data: 0.001) , G_GAN: 1.391, G_L1: 15.894, D_real: 0.044, D_fake: 1.191
+
+[Rank 0] (epoch: 145, iters: 100, time: 0.044, data: 23.036) , G_GAN: 1.247, G_L1: 10.093, D_real: 0.362, D_fake: 0.499
+
+[Rank 0] (epoch: 145, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.715, G_L1: 25.736, D_real: 0.354, D_fake: 0.143
+
+[Rank 0] (epoch: 146, iters: 50, time: 0.051, data: 0.001) , G_GAN: 1.826, G_L1: 24.027, D_real: 0.085, D_fake: 0.208
+
+[Rank 0] (epoch: 146, iters: 150, time: 0.176, data: 0.000) , G_GAN: 3.805, G_L1: 21.784, D_real: 0.771, D_fake: 0.017
+
+[Rank 0] (epoch: 146, iters: 250, time: 0.049, data: 0.001) , G_GAN: 2.329, G_L1: 17.662, D_real: 0.052, D_fake: 0.220
+
+[Rank 0] (epoch: 147, iters: 100, time: 0.044, data: 23.183) , G_GAN: 2.163, G_L1: 21.067, D_real: 0.036, D_fake: 0.158
+
+[Rank 0] (epoch: 147, iters: 200, time: 0.043, data: 0.000) , G_GAN: 1.545, G_L1: 19.763, D_real: 0.177, D_fake: 0.396
+
+[Rank 0] (epoch: 148, iters: 50, time: 0.166, data: 0.001) , G_GAN: 1.530, G_L1: 24.778, D_real: 0.020, D_fake: 0.514
+
+[Rank 0] (epoch: 148, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.665, G_L1: 13.683, D_real: 0.499, D_fake: 0.202
+
+[Rank 0] (epoch: 148, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.849, G_L1: 29.969, D_real: 0.012, D_fake: 0.109
+
+[Rank 0] (epoch: 149, iters: 100, time: 0.043, data: 23.073) , G_GAN: 2.136, G_L1: 26.020, D_real: 0.014, D_fake: 0.398
+
+[Rank 0] (epoch: 149, iters: 200, time: 0.262, data: 0.001) , G_GAN: 1.609, G_L1: 21.628, D_real: 0.035, D_fake: 0.661
+
+[Rank 0] (epoch: 150, iters: 50, time: 0.051, data: 0.001) , G_GAN: 1.452, G_L1: 14.295, D_real: 0.208, D_fake: 0.422
+
+[Rank 0] (epoch: 150, iters: 150, time: 0.049, data: 0.001) , G_GAN: 1.552, G_L1: 13.778, D_real: 0.104, D_fake: 0.662
+
+[Rank 0] (epoch: 150, iters: 250, time: 0.044, data: 0.000) , G_GAN: 1.113, G_L1: 13.015, D_real: 0.365, D_fake: 0.742
+
+[Rank 0] (epoch: 151, iters: 100, time: 0.167, data: 23.122) , G_GAN: 2.307, G_L1: 23.565, D_real: 0.243, D_fake: 0.113
+
+[Rank 0] (epoch: 151, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.300, G_L1: 27.867, D_real: 0.183, D_fake: 1.040
+
+[Rank 0] (epoch: 152, iters: 50, time: 0.050, data: 0.001) , G_GAN: 1.488, G_L1: 12.061, D_real: 0.624, D_fake: 0.272
+
+[Rank 0] (epoch: 152, iters: 150, time: 0.051, data: 0.001) , G_GAN: 2.171, G_L1: 16.651, D_real: 0.064, D_fake: 0.270
+
+[Rank 0] (epoch: 152, iters: 250, time: 0.179, data: 0.001) , G_GAN: 1.722, G_L1: 16.241, D_real: 0.229, D_fake: 0.324
+
+[Rank 0] (epoch: 153, iters: 100, time: 0.044, data: 23.035) , G_GAN: 2.878, G_L1: 14.520, D_real: 0.386, D_fake: 0.071
+
+[Rank 0] (epoch: 153, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.170, G_L1: 17.277, D_real: 0.201, D_fake: 0.176
+
+[Rank 0] (epoch: 154, iters: 50, time: 0.051, data: 0.000) , G_GAN: 1.832, G_L1: 12.296, D_real: 0.366, D_fake: 0.223
+
+[Rank 0] (epoch: 154, iters: 150, time: 0.177, data: 0.001) , G_GAN: 1.966, G_L1: 20.380, D_real: 0.119, D_fake: 0.319
+
+[Rank 0] (epoch: 154, iters: 250, time: 0.046, data: 0.000) , G_GAN: 1.984, G_L1: 25.354, D_real: 0.083, D_fake: 0.489
+
+[Rank 0] (epoch: 155, iters: 100, time: 0.043, data: 23.013) , G_GAN: 1.136, G_L1: 17.096, D_real: 0.616, D_fake: 0.531
+
+[Rank 0] (epoch: 155, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.685, G_L1: 18.035, D_real: 0.026, D_fake: 0.303
+
+[Rank 0] (epoch: 156, iters: 50, time: 0.273, data: 0.001) , G_GAN: 1.943, G_L1: 19.813, D_real: 0.010, D_fake: 0.277
+
+[Rank 0] (epoch: 156, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.424, G_L1: 14.913, D_real: 0.386, D_fake: 0.355
+
+[Rank 0] (epoch: 156, iters: 250, time: 0.043, data: 0.000) , G_GAN: 3.415, G_L1: 25.117, D_real: 0.861, D_fake: 0.026
+
+[Rank 0] (epoch: 157, iters: 100, time: 0.050, data: 22.982) , G_GAN: 1.300, G_L1: 15.610, D_real: 0.350, D_fake: 0.621
+
+[Rank 0] (epoch: 157, iters: 200, time: 0.176, data: 0.000) , G_GAN: 1.753, G_L1: 18.102, D_real: 0.304, D_fake: 0.222
+
+[Rank 0] (epoch: 158, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.631, G_L1: 17.532, D_real: 0.016, D_fake: 0.698
+
+[Rank 0] (epoch: 158, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.516, G_L1: 18.402, D_real: 0.343, D_fake: 0.301
+
+[Rank 0] (epoch: 158, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.028, G_L1: 28.957, D_real: 0.160, D_fake: 0.291
+
+[Rank 0] (epoch: 159, iters: 100, time: 0.174, data: 22.977) , G_GAN: 1.068, G_L1: 19.194, D_real: 0.422, D_fake: 0.673
+
+[Rank 0] (epoch: 159, iters: 200, time: 0.042, data: 0.001) , G_GAN: 1.230, G_L1: 20.706, D_real: 0.050, D_fake: 0.879
+
+[Rank 0] (epoch: 160, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.533, G_L1: 21.416, D_real: 2.118, D_fake: 0.150
+
+[Rank 0] (epoch: 160, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.711, G_L1: 20.045, D_real: 0.193, D_fake: 0.084
+
+[Rank 0] (epoch: 160, iters: 250, time: 0.175, data: 0.001) , G_GAN: 1.990, G_L1: 13.921, D_real: 0.871, D_fake: 0.126
+
+[Rank 0] (epoch: 161, iters: 100, time: 0.050, data: 23.082) , G_GAN: 1.308, G_L1: 19.642, D_real: 0.160, D_fake: 0.711
+
+[Rank 0] (epoch: 161, iters: 200, time: 0.050, data: 0.001) , G_GAN: 3.372, G_L1: 24.610, D_real: 0.026, D_fake: 0.049
+
+[Rank 0] (epoch: 162, iters: 50, time: 0.044, data: 0.000) , G_GAN: 1.630, G_L1: 13.898, D_real: 0.573, D_fake: 0.347
+
+[Rank 0] (epoch: 162, iters: 150, time: 0.275, data: 0.000) , G_GAN: 1.604, G_L1: 20.405, D_real: 0.164, D_fake: 0.412
+
+[Rank 0] (epoch: 162, iters: 250, time: 0.044, data: 0.000) , G_GAN: 1.438, G_L1: 16.106, D_real: 0.490, D_fake: 0.396
+
+[Rank 0] (epoch: 163, iters: 100, time: 0.050, data: 23.117) , G_GAN: 1.289, G_L1: 15.290, D_real: 0.043, D_fake: 0.818
+
+[Rank 0] (epoch: 163, iters: 200, time: 0.050, data: 0.000) , G_GAN: 1.395, G_L1: 11.465, D_real: 0.309, D_fake: 0.568
+
+[Rank 0] (epoch: 164, iters: 50, time: 0.179, data: 0.000) , G_GAN: 1.052, G_L1: 11.987, D_real: 0.178, D_fake: 0.987
+
+[Rank 0] (epoch: 164, iters: 150, time: 0.046, data: 0.001) , G_GAN: 1.653, G_L1: 20.714, D_real: 0.609, D_fake: 0.243
+
+[Rank 0] (epoch: 164, iters: 250, time: 0.051, data: 0.001) , G_GAN: 2.570, G_L1: 21.372, D_real: 0.112, D_fake: 0.118
+
+[Rank 0] (epoch: 165, iters: 100, time: 0.045, data: 23.056) , G_GAN: 1.229, G_L1: 10.977, D_real: 0.177, D_fake: 0.836
+
+[Rank 0] (epoch: 165, iters: 200, time: 0.186, data: 0.001) , G_GAN: 2.569, G_L1: 17.214, D_real: 0.979, D_fake: 0.054
+
+[Rank 0] (epoch: 166, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.002, G_L1: 14.193, D_real: 0.251, D_fake: 1.415
+
+[Rank 0] (epoch: 166, iters: 150, time: 0.042, data: 0.001) , G_GAN: 2.794, G_L1: 19.469, D_real: 0.092, D_fake: 0.082
+
+[Rank 0] (epoch: 166, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.717, G_L1: 12.214, D_real: 0.507, D_fake: 0.072
+
+[Rank 0] (epoch: 167, iters: 100, time: 0.181, data: 23.152) , G_GAN: 1.739, G_L1: 12.524, D_real: 0.402, D_fake: 0.284
+
+[Rank 0] (epoch: 167, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.201, G_L1: 15.328, D_real: 0.317, D_fake: 0.138
+
+[Rank 0] (epoch: 168, iters: 50, time: 0.050, data: 0.001) , G_GAN: 1.685, G_L1: 12.383, D_real: 0.696, D_fake: 0.222
+
+[Rank 0] (epoch: 168, iters: 150, time: 0.050, data: 0.001) , G_GAN: 1.728, G_L1: 13.483, D_real: 0.538, D_fake: 0.211
+
+[Rank 0] (epoch: 168, iters: 250, time: 0.184, data: 0.000) , G_GAN: 1.435, G_L1: 11.553, D_real: 0.196, D_fake: 0.581
+
+[Rank 0] (epoch: 169, iters: 100, time: 0.043, data: 23.050) , G_GAN: 1.444, G_L1: 11.839, D_real: 0.703, D_fake: 0.175
+
+[Rank 0] (epoch: 169, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.276, G_L1: 14.377, D_real: 0.081, D_fake: 0.662
+
+[Rank 0] (epoch: 170, iters: 50, time: 0.042, data: 0.001) , G_GAN: 1.549, G_L1: 15.453, D_real: 0.305, D_fake: 0.386
+
+[Rank 0] (epoch: 170, iters: 150, time: 0.294, data: 0.000) , G_GAN: 2.073, G_L1: 15.999, D_real: 0.261, D_fake: 0.144
+
+[Rank 0] (epoch: 170, iters: 250, time: 0.042, data: 0.001) , G_GAN: 2.778, G_L1: 24.430, D_real: 0.036, D_fake: 0.089
+
+[Rank 0] (epoch: 171, iters: 100, time: 0.043, data: 23.161) , G_GAN: 2.261, G_L1: 35.829, D_real: 0.024, D_fake: 0.163
+
+[Rank 0] (epoch: 171, iters: 200, time: 0.044, data: 0.001) , G_GAN: 1.311, G_L1: 19.693, D_real: 0.136, D_fake: 0.672
+
+[Rank 0] (epoch: 172, iters: 50, time: 0.191, data: 0.001) , G_GAN: 1.698, G_L1: 19.572, D_real: 0.505, D_fake: 0.209
+
+[Rank 0] (epoch: 172, iters: 150, time: 0.050, data: 0.001) , G_GAN: 2.433, G_L1: 16.295, D_real: 0.089, D_fake: 0.132
+
+[Rank 0] (epoch: 172, iters: 250, time: 0.049, data: 0.001) , G_GAN: 2.186, G_L1: 16.836, D_real: 0.370, D_fake: 0.130
+
+[Rank 0] (epoch: 173, iters: 100, time: 0.043, data: 22.975) , G_GAN: 1.241, G_L1: 11.049, D_real: 0.451, D_fake: 0.421
+
+[Rank 0] (epoch: 173, iters: 200, time: 0.184, data: 0.001) , G_GAN: 1.868, G_L1: 17.734, D_real: 0.349, D_fake: 0.218
+
+[Rank 0] (epoch: 174, iters: 50, time: 0.050, data: 0.001) , G_GAN: 2.176, G_L1: 23.210, D_real: 0.025, D_fake: 0.185
+
+[Rank 0] (epoch: 174, iters: 150, time: 0.044, data: 0.001) , G_GAN: 1.382, G_L1: 15.876, D_real: 0.654, D_fake: 0.355
+
+[Rank 0] (epoch: 174, iters: 250, time: 0.043, data: 0.001) , G_GAN: 1.965, G_L1: 26.843, D_real: 0.021, D_fake: 0.263
+
+[Rank 0] (epoch: 175, iters: 100, time: 0.193, data: 22.877) , G_GAN: 1.269, G_L1: 18.704, D_real: 0.045, D_fake: 0.817
+
+[Rank 0] (epoch: 175, iters: 200, time: 0.045, data: 0.001) , G_GAN: 2.740, G_L1: 15.251, D_real: 0.530, D_fake: 0.057
+
+[Rank 0] (epoch: 176, iters: 50, time: 0.051, data: 0.001) , G_GAN: 2.722, G_L1: 15.096, D_real: 0.087, D_fake: 0.084
+
+[Rank 0] (epoch: 176, iters: 150, time: 0.047, data: 0.000) , G_GAN: 1.273, G_L1: 18.435, D_real: 0.044, D_fake: 0.777
+
+[Rank 0] (epoch: 176, iters: 250, time: 0.292, data: 0.001) , G_GAN: 1.640, G_L1: 15.139, D_real: 0.055, D_fake: 0.546
+
+[Rank 0] (epoch: 177, iters: 100, time: 0.043, data: 22.986) , G_GAN: 1.995, G_L1: 26.794, D_real: 0.086, D_fake: 0.256
+
+[Rank 0] (epoch: 177, iters: 200, time: 0.043, data: 0.000) , G_GAN: 2.027, G_L1: 8.472, D_real: 1.685, D_fake: 0.045
+
+[Rank 0] (epoch: 178, iters: 50, time: 0.044, data: 0.001) , G_GAN: 2.510, G_L1: 13.899, D_real: 0.644, D_fake: 0.074
+
+[Rank 0] (epoch: 178, iters: 150, time: 0.187, data: 0.001) , G_GAN: 2.545, G_L1: 16.355, D_real: 0.289, D_fake: 0.085
+
+[Rank 0] (epoch: 178, iters: 250, time: 0.042, data: 0.001) , G_GAN: 1.892, G_L1: 13.330, D_real: 0.263, D_fake: 0.237
+
+[Rank 0] (epoch: 179, iters: 100, time: 0.051, data: 23.112) , G_GAN: 1.074, G_L1: 13.300, D_real: 0.003, D_fake: 0.996
+
+[Rank 0] (epoch: 179, iters: 200, time: 0.050, data: 0.001) , G_GAN: 1.959, G_L1: 10.896, D_real: 0.145, D_fake: 0.240
+
+[Rank 0] (epoch: 180, iters: 50, time: 0.185, data: 0.001) , G_GAN: 2.566, G_L1: 19.532, D_real: 0.106, D_fake: 0.097
+
+[Rank 0] (epoch: 180, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.127, G_L1: 12.386, D_real: 0.918, D_fake: 0.424
+
+[Rank 0] (epoch: 180, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.190, G_L1: 21.930, D_real: 0.200, D_fake: 0.172
+
+[Rank 0] (epoch: 181, iters: 100, time: 0.043, data: 23.132) , G_GAN: 1.619, G_L1: 16.451, D_real: 0.071, D_fake: 0.412
+
+[Rank 0] (epoch: 181, iters: 200, time: 0.343, data: 0.001) , G_GAN: 1.572, G_L1: 16.085, D_real: 0.278, D_fake: 0.310
+
+[Rank 0] (epoch: 182, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.464, G_L1: 13.688, D_real: 0.402, D_fake: 0.336
+
+[Rank 0] (epoch: 182, iters: 150, time: 0.042, data: 0.000) , G_GAN: 1.058, G_L1: 18.326, D_real: 0.025, D_fake: 0.914
+
+[Rank 0] (epoch: 182, iters: 250, time: 0.042, data: 0.001) , G_GAN: 2.782, G_L1: 18.669, D_real: 0.747, D_fake: 0.066
+
+[Rank 0] (epoch: 183, iters: 100, time: 0.198, data: 23.035) , G_GAN: 1.356, G_L1: 13.642, D_real: 0.655, D_fake: 0.389
+
+[Rank 0] (epoch: 183, iters: 200, time: 0.044, data: 0.001) , G_GAN: 2.300, G_L1: 10.772, D_real: 1.743, D_fake: 0.059
+
+[Rank 0] (epoch: 184, iters: 50, time: 0.043, data: 0.001) , G_GAN: 1.902, G_L1: 15.596, D_real: 0.256, D_fake: 0.218
+
+[Rank 0] (epoch: 184, iters: 150, time: 0.053, data: 0.001) , G_GAN: 2.378, G_L1: 14.211, D_real: 0.218, D_fake: 0.128
+
+[Rank 0] (epoch: 184, iters: 250, time: 0.195, data: 0.001) , G_GAN: 2.483, G_L1: 33.292, D_real: 0.422, D_fake: 0.127
+
+[Rank 0] (epoch: 185, iters: 100, time: 0.043, data: 23.047) , G_GAN: 1.657, G_L1: 15.484, D_real: 0.623, D_fake: 0.220
+
+[Rank 0] (epoch: 185, iters: 200, time: 0.043, data: 0.000) , G_GAN: 2.020, G_L1: 16.868, D_real: 0.070, D_fake: 0.272
+
+[Rank 0] (epoch: 186, iters: 50, time: 0.046, data: 0.001) , G_GAN: 2.158, G_L1: 18.752, D_real: 0.144, D_fake: 0.186
+
+[Rank 0] (epoch: 186, iters: 150, time: 0.202, data: 0.000) , G_GAN: 1.633, G_L1: 18.835, D_real: 0.280, D_fake: 0.305
+
+[Rank 0] (epoch: 186, iters: 250, time: 0.050, data: 0.001) , G_GAN: 2.089, G_L1: 17.783, D_real: 0.464, D_fake: 0.127
+
+[Rank 0] (epoch: 187, iters: 100, time: 0.051, data: 23.187) , G_GAN: 2.109, G_L1: 12.075, D_real: 0.278, D_fake: 0.151
+
+[Rank 0] (epoch: 187, iters: 200, time: 0.051, data: 0.001) , G_GAN: 1.545, G_L1: 14.559, D_real: 1.555, D_fake: 0.194
+
+[Rank 0] (epoch: 188, iters: 50, time: 0.472, data: 0.001) , G_GAN: 1.623, G_L1: 17.477, D_real: 0.114, D_fake: 0.329
+
+[Rank 0] (epoch: 188, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.049, G_L1: 17.665, D_real: 0.163, D_fake: 0.179
+
+[Rank 0] (epoch: 188, iters: 250, time: 0.042, data: 0.001) , G_GAN: 1.985, G_L1: 18.343, D_real: 0.058, D_fake: 0.209
+
+[Rank 0] (epoch: 189, iters: 100, time: 0.043, data: 23.060) , G_GAN: 1.739, G_L1: 16.628, D_real: 0.142, D_fake: 0.278
+
+[Rank 0] (epoch: 189, iters: 200, time: 0.191, data: 0.001) , G_GAN: 2.318, G_L1: 20.680, D_real: 0.236, D_fake: 0.145
+
+[Rank 0] (epoch: 190, iters: 50, time: 0.050, data: 0.001) , G_GAN: 1.865, G_L1: 10.332, D_real: 0.374, D_fake: 0.200
+
+[Rank 0] (epoch: 190, iters: 150, time: 0.049, data: 0.001) , G_GAN: 1.153, G_L1: 9.241, D_real: 0.152, D_fake: 0.774
+
+[Rank 0] (epoch: 190, iters: 250, time: 0.051, data: 0.001) , G_GAN: 1.155, G_L1: 17.098, D_real: 0.647, D_fake: 0.457
+
+[Rank 0] (epoch: 191, iters: 100, time: 0.193, data: 23.143) , G_GAN: 2.732, G_L1: 15.546, D_real: 0.099, D_fake: 0.082
+
+[Rank 0] (epoch: 191, iters: 200, time: 0.043, data: 0.001) , G_GAN: 2.190, G_L1: 12.489, D_real: 0.495, D_fake: 0.116
+
+[Rank 0] (epoch: 192, iters: 50, time: 0.043, data: 0.001) , G_GAN: 2.248, G_L1: 22.113, D_real: 0.029, D_fake: 0.163
+
+[Rank 0] (epoch: 192, iters: 150, time: 0.043, data: 0.001) , G_GAN: 1.431, G_L1: 11.301, D_real: 0.633, D_fake: 0.312
+
+[Rank 0] (epoch: 192, iters: 250, time: 0.196, data: 0.001) , G_GAN: 1.407, G_L1: 15.236, D_real: 0.245, D_fake: 0.373
+
+[Rank 0] (epoch: 193, iters: 100, time: 0.042, data: 23.033) , G_GAN: 1.354, G_L1: 9.033, D_real: 0.192, D_fake: 0.396
+
+[Rank 0] (epoch: 193, iters: 200, time: 0.050, data: 0.001) , G_GAN: 2.795, G_L1: 22.651, D_real: 0.500, D_fake: 0.070
+
+[Rank 0] (epoch: 194, iters: 50, time: 0.049, data: 0.001) , G_GAN: 1.760, G_L1: 15.101, D_real: 0.113, D_fake: 0.257
+
+[Rank 0] (epoch: 194, iters: 150, time: 0.294, data: 0.001) , G_GAN: 0.817, G_L1: 12.097, D_real: 0.336, D_fake: 0.797
+
+[Rank 0] (epoch: 194, iters: 250, time: 0.043, data: 0.000) , G_GAN: 1.831, G_L1: 12.661, D_real: 0.262, D_fake: 0.227
+
+[Rank 0] (epoch: 195, iters: 100, time: 0.051, data: 23.084) , G_GAN: 2.654, G_L1: 15.417, D_real: 0.243, D_fake: 0.098
+
+[Rank 0] (epoch: 195, iters: 200, time: 0.050, data: 0.001) , G_GAN: 0.625, G_L1: 15.010, D_real: 0.005, D_fake: 1.263
+
+[Rank 0] (epoch: 196, iters: 50, time: 0.197, data: 0.001) , G_GAN: 1.377, G_L1: 13.593, D_real: 1.052, D_fake: 0.327
+
+[Rank 0] (epoch: 196, iters: 150, time: 0.044, data: 0.001) , G_GAN: 1.938, G_L1: 14.770, D_real: 0.568, D_fake: 0.193
+
+[Rank 0] (epoch: 196, iters: 250, time: 0.043, data: 0.001) , G_GAN: 2.247, G_L1: 13.199, D_real: 0.333, D_fake: 0.152
+
+[Rank 0] (epoch: 197, iters: 100, time: 0.050, data: 23.133) , G_GAN: 2.310, G_L1: 21.389, D_real: 0.215, D_fake: 0.130
+
+[Rank 0] (epoch: 197, iters: 200, time: 0.203, data: 0.001) , G_GAN: 2.552, G_L1: 20.814, D_real: 0.092, D_fake: 0.100
+
+[Rank 0] (epoch: 198, iters: 50, time: 0.048, data: 0.001) , G_GAN: 3.017, G_L1: 15.388, D_real: 0.203, D_fake: 0.064
+
+[Rank 0] (epoch: 198, iters: 150, time: 0.053, data: 0.001) , G_GAN: 2.999, G_L1: 20.219, D_real: 0.440, D_fake: 0.072
+
+[Rank 0] (epoch: 198, iters: 250, time: 0.048, data: 0.001) , G_GAN: 1.642, G_L1: 15.746, D_real: 1.032, D_fake: 0.241
+
+[Rank 0] (epoch: 199, iters: 100, time: 0.297, data: 23.182) , G_GAN: 0.903, G_L1: 16.142, D_real: 0.233, D_fake: 0.657
+
+[Rank 0] (epoch: 199, iters: 200, time: 0.043, data: 0.001) , G_GAN: 1.109, G_L1: 9.874, D_real: 0.316, D_fake: 0.519
+
+[Rank 0] (epoch: 200, iters: 50, time: 0.043, data: 0.001) , G_GAN: 0.942, G_L1: 21.025, D_real: 0.496, D_fake: 0.640
+
+[Rank 0] (epoch: 200, iters: 150, time: 0.043, data: 0.001) , G_GAN: 2.044, G_L1: 14.212, D_real: 0.545, D_fake: 0.193
+
+[Rank 0] (epoch: 200, iters: 250, time: 0.198, data: 0.001) , G_GAN: 1.907, G_L1: 19.619, D_real: 0.015, D_fake: 0.208
+

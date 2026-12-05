@@ -1,0 +1,11 @@
+{
+ "finished": "2026-12-05 09:36:11",
+ "epochs": 200,
+ "total_iters": 50000,
+ "iters_per_epoch": 250,
+ "train_hours": 4.262,
+ "gpu": "NVIDIA RTX 4000 Ada Generation",
+ "gpus_all_sessions": [
+  "NVIDIA RTX 4000 Ada Generation"
+ ]
+}

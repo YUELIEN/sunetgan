@@ -1,0 +1,6 @@
+{
+ "impostor_mean": 0.009642226621508598,
+ "impostor_std": 0.061288077384233475,
+ "impostor_p99": 0.15999674797058105,
+ "note": "cosine similarity between ArcFace embeddings of real photos of different subjects"
+}
